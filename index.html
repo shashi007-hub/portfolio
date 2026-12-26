@@ -1,388 +1,276 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Oxygen+Mono&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="styles/styles.css" />
-    <title>Srikhar's Portfolio</title>
-  </head>
-  <body>
-    <nav>
-      <ul>
-        <li>
-          <a>
-            <h1>
-              <span class="fa-solid fa-terminal"></span>
-              <span>Srikhar Shashi</span>
-            </h1>
-          </a>
-        </li>
-        <li><a href="">Projects</a></li>
-        <li><a href="">About </a></li>
-        <li><a href="">Contact </a></li>
-        <li>
-          <a href="https://www.linkedin.com/in/srikhar-shashi" target="_blank"><i class="fab fa-linkedin-in"></i> </a>
-        </li>
-        <li>
-          <a href="https://github.com/srikharshashi" target="_blank"><i class="fa-brands fa-github"></i></a>
-        </li>
-        <li><a href="https://drive.google.com/file/d/1Ue467JewSduf9EOkSatINhfr4Ybx5mme/view?usp=sharing" 
-          target="_blank" class="resume_button">Resume</a></li>
-      </ul>
-    </nav>
-    <section id="intro">
-      <p class="name">
-        Hi, my name is
-        <span>Srikhar Shashi.</span>
-      </p>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Srikhar Shashi Dasoju · Werkstudent, backend, full-stack and AI/ML</title>
+<meta name="description" content="MSc Computer Science student at TU Dresden with 2 years of backend and full-stack experience, looking for a Werkstudent position.">
+<meta property="og:title" content="Srikhar Shashi Dasoju · Werkstudent, backend, full-stack and AI/ML">
+<meta property="og:description" content="MSc Computer Science student at TU Dresden with 2 years of backend and full-stack experience, looking for a Werkstudent position.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%238a2a1c'/%3E%3Cpath d='M5 27v-5h5v-5h5v-5h5V7h6v20z' fill='%23f7f5f0'/%3E%3Ccircle cx='8' cy='8' r='4' fill='%23f2b233'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&amp;family=IBM+Plex+Mono&amp;family=Mukta:wght@400;600&amp;display=swap">
+<style>
+:root{color-scheme:light dark;--ground:#f4f5f2;--surface:#ffffff;--ink:#1b1512;--ink-muted:#55504c;--lal:#8a2a1c;--band:#8a2a1c;--on-band:#f7f5f0;--haldi:#f2b233;--on-haldi:#1b1512;--slab:#1b1512;--on-slab:#f7f5f0;--line:#cfccc5;--line-strong:#7d7670;--space-1:9px;--space-2:18px;--space-3:27px;--space-4:45px;--space-5:72px;--radius-sm:2px;--radius-arch:999px;--font-display:"Anek Latin", "Mukta", system-ui, sans-serif;--font-body:"Mukta", system-ui, sans-serif;--font-mono:"IBM Plex Mono", ui-monospace, monospace;}
+@media (prefers-color-scheme:dark){:root{--ground:#141110;--surface:#1e1a18;--ink:#f2eee8;--ink-muted:#bdb5ae;--lal:#ff9c85;--band:#6e2015;--on-band:#f7f5f0;--haldi:#f2b233;--on-haldi:#1b1512;--slab:#251f1c;--on-slab:#f7f5f0;--line:#3a3330;--line-strong:#857c76;}}
+body{margin:0;background:var(--ground)}
 
-      <h2>I develop web applications.</h2>
+.pf{background:var(--ground);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:29px}
+.pf *{box-sizing:border-box}
+.pf h1,.pf h2,.pf h3{font-family:var(--font-display);margin:0}
+.pf p{margin:0}
+.pf a{color:var(--lal);text-underline-offset:4px}
+.pf :focus-visible{outline:2px solid var(--lal);outline-offset:3px}
+.pf-wrap{max-width:1120px;margin:0 auto;padding-left:var(--space-4);padding-right:var(--space-4)}
+.pf-meta{font-family:var(--font-mono);font-size:14px;line-height:20px;color:var(--ink-muted)}
 
-      <p>
-        I'm a student and an engineer specializing in Backend Development and
-        Flutter Development.
-      </p>
+.pf-top{background:var(--band);color:var(--on-band)}
+.pf-header{display:flex;flex-wrap:wrap;gap:var(--space-2);justify-content:space-between;padding-top:var(--space-3);padding-bottom:var(--space-3);font-family:var(--font-display);font-weight:600}
+.pf-nav{display:flex;flex-wrap:wrap;gap:0 var(--space-3)}
+.pf .pf-top a{color:var(--on-band)}
+.pf .pf-nav a{text-decoration:none}
+.pf .pf-nav a:hover{text-decoration:underline}
+.pf .pf-top :focus-visible,.pf .pf-slab :focus-visible{outline-color:var(--haldi)}
+.pf-hero{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);align-items:end;padding-top:var(--space-4)}
+.pf-hero-text{padding-bottom:var(--space-4)}
+.pf .pf-hero h1{font-size:104px;line-height:96px;font-weight:750;font-stretch:125%;letter-spacing:-.01em}
+.pf .pf-hero h1 span{display:block;font-size:40px;line-height:48px;font-weight:500;color:var(--haldi);margin-top:var(--space-1)}
+.pf-lead{font-size:22px;line-height:33px;max-width:26em}
+.pf-hero .pf-lead{margin-top:var(--space-3)}
+.pf-actions{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-3)}
 
-      <p>
-        Currently, I'm a student at
-        <a href="www.ngit.ac.in">NGIT</a>
-      </p>
-    </section>
-    <div class="gradient"></div>
+.pf .pf-btn{display:inline-block;padding:11px 24px;border:2px solid var(--line-strong);color:var(--ink);text-decoration:none;font-weight:600}
+.pf .pf-btn:hover{text-decoration:underline}
+.pf .pf-top .pf-btn{border-color:var(--on-band)}
+.pf .pf-top .pf-btn-primary,.pf .pf-btn-primary{background:var(--haldi);border-color:var(--haldi);color:var(--on-haldi)}
 
-    <div class="section-blue">
-      <section id="projects">
-        <h2>Projects I'm proud of</h2>
-        <article>
-          <div class="text">
-            <a
-              href="https://github.com/srikharshashi/trash-detection-docs"
-              target="_blank"
-              ><h3>
-                <i class="fa-brands fa-github"></i>Trash Detection and Reporting
-                using YOLOv5 and Drone Kit
-              </h3></a
-            >
-            <ul class="para">
-              <li>
-                The Trash Detection and Reporting project aims to automate the<b>
-                  evaluation of sanitation and cleaning in large areas</b
-                >
-                without manual inspection.
-              </li>
-              <li>
-                Aerial Images captured via a drone are then inferred using a
-                <b>custom trained YOLOv5 model</b>
-              </li>
-              <li>
-                When the threshold is exceeded, authorities receive alerts
-                through a <b> ServiceNow Incident</b>.
-              </li>
-              <li>
-                The <b>images are stored in Amazon S3</b> with references in the
-                database for easy retrieval.
-              </li>
-              <li>
-                The project includes a <b>web app</b> for viewing the images,
-                and a <b>mobile app called Drone Command</b> to control the
-                drone's missions.
-              </li>
-              <li>
-                Additionally,
-                <b
-                  >a Trash Detection Client performs GPU-enabled deep-learning
-                  inference</b
-                >
-                updates the database with the results.
-              </li>
-              <li>
-                A backend server with MongoDB and Express.js supports data
-                management and <b>websocket based drone-control alogrithm</b>
-              </li>
-              <li>
-                All the hosting is done on AWS using a basic<b>
-                  EC2 instance and an S3 bucket with MongoDB Atlas for DB
-                  Hosting.</b
-                >
-              </li>
-            </ul>
+.pf-yantra{display:block;width:100%;height:auto}
+.pf-yantra .ln{fill:none;stroke:var(--on-band);stroke-width:1.5;opacity:.6}
+.pf-yantra .solid{fill:var(--on-band)}
+.pf-yantra .cut{fill:var(--band)}
+.pf-yantra .sun{fill:var(--haldi)}
+.pf-yantra .ray{fill:none;stroke:var(--haldi);stroke-width:2.5}
 
-            <h4>Tech Stack</h4>
-            <ul class="tech-stack">
-              <li><i class="fa-brands fa-node-js" title="NodeJS"></i></li>
-              <li><i class="fa-brands fa-aws" title="AWS"></i></li>
-              <li><i class="fa-brands fa-react" title="React"></i></li>
-              <li>
-                <img
-                  src="./img/flutter.png"
-                  alt="Flutter"
-                  title="Flutter"
-                  class="tech-stack-img flutter-icon"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/mongodb.svg"
-                  alt="MongoDB"
-                  title="MongoDB"
-                  class="mongo-icon tech-stack-img"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/drone.png"
-                  alt="DroneKit"
-                  title="DroneKit"
-                  class="drone-icon tech-stack-img"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/pytorch-icon.svg"
-                  alt="PyTorch"
-                  title="PyTorch"
-                  class="torch-icon tech-stack-img"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/websocket.png"
-                  alt="PyTorch"
-                  title="WebSockets"
-                  class="socket-icon tech-stack-img"
-                />
-              </li>
-            </ul>
-          </div>
+.pf-scale{height:27px;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 90px) left top/100% 27px no-repeat,repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 9px) left top/100% 12px no-repeat}
+.pf-top .pf-scale{border-top:2px solid var(--on-band)}
 
-          <img
-            src="https://images.unsplash.com/photo-1473968512647-3e447244af8f"
-            class="project-image"
-          />
-        </article>
-        <article class="reverse">
-          <div class="text">
-            <a
-              href="https://github.com/srikharshashi/sih2022-docs"
-              target="_blank"
-              ><h3>
-                <i class="fa-brands fa-github"></i>Intelligent Crime Reporting
-                and Intervention System
-              </h3></a
-            >
-            <ul class="para">
-              <li>
-                The system allows citizens to
-                <b>anonymously report crimes</b> through a mobile app, providing
-                media evidence and exact location.
-              </li>
-              <li>
-                <b>The Patrol App</b> enables authorities to respond quickly,
-                with a maximum of five cases per patrol authority scheduled
-                using a <b>queue based on priority.</b>
-              </li>
-              <li>
-                The backend employs
-                <b>ML models for face detection and NLP crime categorization</b>
-                calculating a crime score for case prioritization.
-              </li>
-              <li>
-                An Admin App provides live case updates, location-wise
-                statistics, and a
-                <b>centralized view for higher authorities.</b>
-              </li>
-              <li>
-                The system incentivizes reporters with crypto tokens using
-                <b>ERC-20 based smart contracts</b>
-              </li>
-            </ul>
+.pf-now{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-3);padding-top:var(--space-4)}
+.pf-now div{border-top:4px solid var(--ink);padding-top:var(--space-2)}
+.pf-now h3{font-size:16px;line-height:24px;font-weight:500;color:var(--lal);margin-bottom:var(--space-1)}
+.pf-now p{font-size:20px;line-height:29px;font-weight:600}
 
-            <h4>Tech Stack</h4>
-            <ul class="tech-stack">
-              <li><i class="fa-brands fa-node-js" title="NodeJS"></i></li>
-              <li><i class="fa-brands fa-aws" title="AWS"></i></li>
-              <li><i class="fa-brands fa-react" title="React"></i></li>
-              <li>
-                <img
-                  src="./img/flutter.png"
-                  alt="Flutter"
-                  title="Flutter"
-                  class="tech-stack-img flutter-icon"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/mongodb.svg"
-                  alt="MongoDB"
-                  title="MongoDB"
-                  class="mongo-icon tech-stack-img"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/azure.png"
-                  alt="Azure Face Detection"
-                  title="Azure Face Detection"
-                  class="drone-icon tech-stack-img"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/flask.png"
-                  alt="Flask"
-                  title="Flask"
-                  class="torch-icon tech-stack-img"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/websocket.png"
-                  alt="WebSockets"
-                  title="WebSockets"
-                  class="socket-icon tech-stack-img"
-                />
-              </li>
-            </ul>
-          </div>
+.pf-section{padding-top:var(--space-5)}
+.pf .pf-section h2{font-size:48px;line-height:52px;font-weight:750;font-stretch:125%;margin-bottom:var(--space-3)}
 
-          <img
-            src="https://user-images.githubusercontent.com/37980605/179389499-5d3868db-8136-41ef-b578-35c872375798.png"
-            class="project-image"
-          />
-        </article>
-        <article>
-          <div class="text">
-            <a
-              href="https://github.com/srikharshashi/trash-detection-docs"
-              target="_blank"
-              ><h3>
-                <i class="fa-brands fa-github"></i>Trash Detection and Reporting
-                using YOLOv5 and Drone Kit
-              </h3></a
-            >
-            <ul class="para">
-              <li>
-                The Trash Detection and Reporting project aims to automate the<b>
-                  evaluation of sanitation and cleaning in large areas</b
-                >
-                without manual inspection.
-              </li>
-              <li>
-                <b
-                  >Utilizing a drone to capture aerial images, a custom YOLOv5
-                  model detects trash in the images</b
-                >.
-              </li>
-              <li>
-                When the threshold is exceeded, authorities receive alerts
-                through a ServiceNow Incident.
-              </li>
-              <li>
-                The images are stored in Amazon S3 with references in the
-                database for easy retrieval.
-              </li>
-              <li>
-                The project includes a web app for viewing the images, and a
-                mobile app called Drone Command to control the drone's missions.
-              </li>
-              <li>
-                Additionally, a Trash Detection Client performs GPU-enabled
-                trash detection and updates the database with the results.
-              </li>
-              <li>
-                A backend server with MongoDB and Express.js supports data
-                management, while a React web application allows users to view
-                the inferred images.
-              </li>
-              <li>
-                All the hosting is done on AWS using a basic EC2 instance and an
-                S3 bucket with MongoDB Atlas for DB Hosting.
-              </li>
-            </ul>
+.pf-project{display:grid;grid-template-columns:240px 1fr;gap:var(--space-3);padding:var(--space-4) 0;border-top:2px solid var(--ink)}
+.pf-num{font-family:var(--font-display);font-size:96px;line-height:84px;font-weight:750;font-stretch:125%;color:var(--lal)}
+.pf-num+.pf-meta{margin-top:var(--space-2)}
+.pf .pf-project h3{font-size:30px;line-height:36px;font-weight:650;margin-bottom:var(--space-1)}
+.pf-project p{max-width:34em}
+.pf-kind{color:var(--lal);font-weight:600}
+.pf-tags{display:flex;flex-wrap:wrap;gap:0 var(--space-2);margin:var(--space-2) 0 0;padding:0;list-style:none}
+.pf-tags li{font-family:var(--font-mono);font-size:14px;line-height:24px;border-bottom:3px solid var(--haldi)}
 
-            <h4>Tech Stack</h4>
-            <ul class="tech-stack">
-              <li><i class="fa-brands fa-node-js" title="NodeJS"></i></li>
-              <li><i class="fa-brands fa-aws" title="AWS"></i></li>
-              <li><i class="fa-brands fa-react" title="React"></i></li>
-              <li>
-                <img
-                  src="./img/flutter.png"
-                  alt="Flutter"
-                  title="Flutter"
-                  class="tech-stack-img flutter-icon"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/mongodb.svg"
-                  alt="MongoDB"
-                  title="MongoDB"
-                  class="mongo-icon tech-stack-img"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/drone.png"
-                  alt="DroneKit"
-                  title="DroneKit"
-                  class="drone-icon tech-stack-img"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/pytorch-icon.svg"
-                  alt="PyTorch"
-                  title="PyTorch"
-                  class="torch-icon tech-stack-img"
-                />
-              </li>
-              <li>
-                <img
-                  src="./img/websocket.png"
-                  alt="PyTorch"
-                  title="WebSockets"
-                  class="socket-icon tech-stack-img"
-                />
-              </li>
-            </ul>
-          </div>
+.pf-path{display:grid;grid-template-columns:240px 1fr;gap:var(--space-3)}
+.pf-path>.pf-meta{padding:var(--space-1) 27px var(--space-4) 0;text-align:right;background:repeating-linear-gradient(180deg,var(--line-strong) 0 1px,transparent 1px 9px) right top/12px 100% no-repeat}
+.pf-path>div:last-child{padding-bottom:var(--space-4)}
+.pf .pf-path h3{font-size:30px;line-height:36px;font-weight:650}
 
-          <img
-            src="https://images.unsplash.com/photo-1473968512647-3e447244af8f"
-            class="project-image"
-          />
-        </article>
-      </section>
-    </div>
-    <div class="gradient"></div>
-    <div class="section-plum">
-      <section id="contact">
-        <h2>Contact Me</h2>
-        <p>You can contact me at the give address</p>
-        <a href="mailto:dasojusrikhar@gmail.com" class="resume_button"
-          >Email Me</a
-        >
-      </section>
-    </div>
-    <div class="gradient"></div>
-    <footer>
-      <h2>Srikhar Shashi &middot; Developer</h2>
-    <a href="https://www.linkedin.com/in/srikhar-shashi" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>  
-      <a href="https://github.com/srikharshashi"><i class="fa-brands fa-github"></i></a> 
-      <a href="mailto:dasojusrikhar@gmail.com"><i class="fa-regular fa-envelope"></i></a> 
-      <p>&copy; 2023 Srikhar Shashi. All rights reserved.</p>
-      <p>Made with ❤ by Srikhar Shashi</p>
-    </footer>
-  </body>
+.pf-slab{background:var(--slab);color:var(--on-slab);margin-top:var(--space-5);padding-bottom:var(--space-5)}
+.pf-slab .pf-scale{color:var(--haldi);margin-bottom:var(--space-4)}
+.pf .pf-slab h2{font-size:48px;line-height:52px;font-weight:750;font-stretch:125%;margin-bottom:var(--space-2)}
+.pf .pf-slab a{color:var(--haldi);font-size:24px;overflow-wrap:anywhere;text-underline-offset:9px}
+
+@media (max-width:760px){
+.pf-wrap{padding-left:var(--space-3);padding-right:var(--space-3)}
+.pf-hero,.pf-project{grid-template-columns:1fr}
+.pf-hero{gap:0}
+.pf-hero-text{padding-bottom:var(--space-3)}
+.pf .pf-hero h1{font-size:60px;line-height:60px}
+.pf .pf-hero h1 span{font-size:28px;line-height:36px}
+.pf-now{grid-template-columns:1fr 1fr}
+.pf .pf-section h2,.pf .pf-slab h2{font-size:34px;line-height:40px}
+.pf-path{grid-template-columns:96px 1fr;gap:var(--space-2)}
+}
+
+.pf .pf-seek{background:var(--haldi);color:var(--on-haldi);padding:var(--space-2) var(--space-3);margin-top:var(--space-3);font-size:17px;line-height:26px}
+.pf-seek strong{display:block;font-family:var(--font-display);font-size:24px;line-height:34px;font-weight:750}
+.pf .pf-top .pf-seek+.pf-lead{margin-top:var(--space-3)}
+.pf .pf-top .pf-actions .pf-btn-primary{background:var(--on-band);border-color:var(--on-band);color:var(--band)}
+.pf-results{background:var(--haldi);color:var(--on-haldi);padding:var(--space-4) 0}
+.pf-results .pf-wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-3)}
+.pf-stat b{display:block;font-family:var(--font-display);font-size:72px;line-height:72px;font-weight:750;font-stretch:115%}
+.pf-stat span{display:block;border-top:2px solid var(--on-haldi);padding-top:var(--space-1);margin-top:var(--space-1);font-weight:600;line-height:24px;font-size:17px}
+
+.pf-feature{background:var(--slab);color:var(--on-slab);padding:var(--space-4);margin-bottom:var(--space-4)}
+.pf .pf-feature h3{font-size:44px;line-height:48px;font-weight:750;font-stretch:115%;margin:var(--space-1) 0 var(--space-2)}
+.pf-feature .pf-kind{color:var(--haldi)}
+.pf-flow{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--space-2);list-style:none;margin:var(--space-3) 0;padding:0}
+.pf-flow li{position:relative;border:1.5px solid var(--on-slab);padding:var(--space-1);font-weight:600;line-height:22px;font-size:16px}
+.pf-flow li small{display:block;font-weight:400;font-size:14px;line-height:20px;margin-top:4px}
+.pf-flow li+li::before{content:"";position:absolute;left:-18px;top:50%;width:16px;height:2px;background:var(--haldi)}
+.pf-feature ul.pf-points li::marker{color:var(--haldi)}
+.pf-points{margin:var(--space-2) 0 0;padding-left:20px;max-width:44em}
+.pf-points li{margin-bottom:var(--space-1)}
+.pf-points li::marker{color:var(--lal)}
+.pf .pf-project details{margin-top:var(--space-2)}
+.pf summary{cursor:pointer;font-weight:600;color:var(--lal)}
+
+.pf-role{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:var(--space-2);border-top:4px solid var(--ink);padding-top:var(--space-2)}
+.pf .pf-role h3{font-size:30px;line-height:36px;font-weight:650}
+.pf-areas{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-3);margin-top:var(--space-3)}
+.pf-areas>div{border-top:1px solid var(--line-strong);padding-top:var(--space-2)}
+.pf .pf-areas h4{margin:0 0 var(--space-1);font-size:18px;line-height:26px;color:var(--lal)}
+
+.pf-skills{background:var(--band);color:var(--on-band);margin-top:var(--space-5);padding:var(--space-5) 0}
+.pf-skills dl{margin:0}
+.pf-skills dl div{display:grid;grid-template-columns:240px 1fr;gap:var(--space-3);border-top:1.5px solid var(--on-band);padding:var(--space-2) 0;align-items:baseline}
+.pf-skills dt{color:var(--haldi);font-weight:600}
+.pf-skills dd{margin:0;font-family:var(--font-display);font-size:28px;line-height:36px;font-weight:600}
+.pf .pf-skills h2{font-size:48px;line-height:52px;font-weight:750;font-stretch:125%;margin-bottom:var(--space-3)}
+
+.pf-awards{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-3)}
+.pf-award{background:var(--surface);border:2px solid var(--lal);border-radius:var(--radius-arch) var(--radius-arch) 0 0;padding:var(--space-4) var(--space-3) var(--space-3);text-align:center}
+.pf-award b{display:block;font-family:var(--font-display);font-size:64px;line-height:68px;font-weight:750;font-stretch:115%;color:var(--lal)}
+.pf .pf-award h3{font-size:22px;line-height:28px;font-weight:650;margin:var(--space-2) 0 var(--space-1)}
+
+.pf-contacts{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-4)}
+
+@media (max-width:760px){
+.pf-results .pf-wrap{grid-template-columns:1fr 1fr}
+.pf-stat b{font-size:48px;line-height:52px}
+.pf-feature{padding:var(--space-3)}
+.pf .pf-feature h3{font-size:32px;line-height:36px}
+.pf-flow{grid-template-columns:1fr}
+.pf-flow li+li::before{left:18px;top:-18px;width:2px;height:16px}
+.pf-areas,.pf-awards{grid-template-columns:1fr}
+.pf-skills dl div{grid-template-columns:1fr;gap:var(--space-1)}
+.pf-skills dd{font-size:22px;line-height:30px}
+.pf .pf-skills h2{font-size:34px;line-height:40px}
+}
+
+.pf .pf-quip{margin-top:var(--space-2);max-width:13em;font-weight:600;font-size:17px;line-height:24px;color:var(--lal);border-top:3px solid var(--haldi);padding-top:var(--space-1)}
+.pf .pf-feature .pf-quip{color:var(--haldi);max-width:none;border:0;padding:0}
+.pf .pf-hook{margin-top:var(--space-3);font-family:var(--font-display);font-weight:600;font-size:26px;line-height:34px;max-width:18em}
+.pf .pf-clock{margin-top:var(--space-1);margin-bottom:var(--space-2);text-align:center;font-family:var(--font-mono);font-size:14px;line-height:20px;min-height:20px}
+
+.pf .pf-feature .pf-links{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-3);align-items:center;margin-top:var(--space-3)}
+.pf .pf-feature .pf-links a{color:var(--haldi);font-weight:600}
+.pf .pf-feature .pf-links a.pf-btn-primary{color:var(--on-haldi)}
+.pf .pf-feature h4{margin:var(--space-3) 0 0;font-size:18px;line-height:26px;color:var(--haldi)}
+.pf .pf-feature :focus-visible{outline-color:var(--haldi)}
+
+.pf .pf-repo{margin-top:var(--space-2)}
+.pf .pf-repo a{display:inline-flex;align-items:flex-start;gap:var(--space-1);font-weight:600;line-height:24px}
+.pf-gh{width:20px;height:20px;flex:none;margin-top:2px;fill:currentColor}
+.pf .pf-feature .pf-links a:not(.pf-btn){display:inline-flex;align-items:center;gap:var(--space-1)}
+
+/* yantra: living sky, draggable sun, hour dial */
+.pf .pf-top{transition:background-color .6s}
+.pf .pf-yantra{overflow:visible}
+.pf-yantra .cut{transition:fill .6s}
+.pf-yantra .stars{fill:var(--on-band);opacity:0;transition:opacity .6s}
+.pf-yantra .hr{fill:var(--on-band);stroke:var(--band);stroke-width:6px;paint-order:stroke;font:600 19px var(--font-mono);text-anchor:middle;dominant-baseline:middle}
+.pf-yantra .shade-edge{fill:none;stroke:var(--band);stroke-width:10}
+.pf-yantra .shade{fill:none;stroke:var(--haldi);stroke-width:5;stroke-linecap:round}
+.pf-yantra .hit{fill:transparent}
+.pf-yantra .orb{cursor:grab;touch-action:none}
+.pf-yantra.dragging .orb{cursor:grabbing}
+.pf .pf-yantra .orb:focus{outline:none}
+.pf-yantra .orb:focus-visible .hit{stroke:var(--haldi);stroke-width:2;stroke-dasharray:4 5}
+.pf-yantra .moon{display:none}
+.pf-yantra.night .sun{fill:var(--on-band)}
+.pf-yantra.night .moon{display:block;fill:var(--band)}
+.pf-yantra.night .stars{opacity:.9}
+.pf-yantra.night .cut{fill:var(--haldi)}
+.pf-yantra.night .ray,.pf-yantra.night .shade,.pf-yantra.night .shade-edge{display:none}
+@media (prefers-reduced-motion:reduce){.pf .pf-top,.pf-yantra .cut,.pf-yantra .stars{transition:none}}
+.pf .pf-skills{transition:background-color .6s}
+.pf .pf-num,.pf .pf-kind,.pf a,.pf .pf-award{transition:color .6s,border-color .6s}
+@media (prefers-reduced-motion:reduce){.pf .pf-skills,.pf .pf-num,.pf .pf-kind,.pf a,.pf .pf-award{transition:none}}
+</style>
+</head>
+<body>
+<div class="pf"><div class="pf-top"><header class="pf-wrap pf-header"><span>Dresden, Germany</span><nav class="pf-nav"><a class="" href="https://srikharshashi.tech/resume" target="_blank" rel="noopener">Resume</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#awards">Awards</a><a href="#contact">Contact</a></nav></header><div class="pf-wrap pf-hero"><div class="pf-hero-text"><h1>Srikhar <span>Shashi Dasoju</span></h1><p class="pf-seek"><strong>Looking for a Werkstudent position</strong>Backend, full-stack or AI/ML · up to 20&nbsp;h/week · Dresden</p><p class="pf-lead">MSc Computer Science student at TU Dresden with 2 years of backend and full-stack experience (Java, Spring Boot, Angular) building workflow-driven financial systems.</p><div class="pf-actions"><a class="pf-btn pf-btn-primary" href="#contact">Contact me about a role</a><a class="pf-btn" href="#work">See my work</a><a class="pf-btn" href="https://srikharshashi.tech/resume" target="_blank" rel="noopener">Resume (PDF)</a></div></div><div><svg class="pf-yantra" viewBox="-24 0 568 400"><g class="stars" aria-hidden="true"><circle cx="10" cy="40" r="2"/><circle cx="58" cy="96" r="1.5"/><circle cx="96" cy="22" r="2.5"/><circle cx="140" cy="70" r="1.5"/><circle cx="188" cy="30" r="2"/><circle cx="232" cy="82" r="1.5"/><circle cx="290" cy="18" r="2"/><circle cx="392" cy="26" r="1.5"/><circle cx="486" cy="100" r="2.5"/><circle cx="522" cy="36" r="1.5"/><circle cx="30" cy="160" r="1.5"/><circle cx="505" cy="190" r="2"/><circle cx="470" cy="8" r="1.5"/><circle cx="160" cy="120" r="1.2"/></g><path class="ln" d="M16 380A244 244 0 0 1 504 380"/><path class="ln" d="M52 380A208 208 0 0 1 468 380"/><path class="ln" d="M110 380A150 150 0 0 1 410 380"/><path class="ln" d="M52.0 380.0L16.0 380.0"/><path class="ln" d="M32.9 360.1L16.9 358.7"/><path class="ln" d="M35.5 340.4L19.7 337.6"/><path class="ln" d="M39.8 321.0L24.3 316.8"/><path class="ln" d="M64.5 308.9L30.7 296.5"/><path class="ln" d="M53.4 283.6L38.9 276.9"/><path class="ln" d="M62.5 266.0L48.7 258.0"/><path class="ln" d="M73.2 249.2L60.1 240.0"/><path class="ln" d="M100.7 246.3L73.1 223.2"/><path class="ln" d="M98.8 218.8L87.5 207.5"/><path class="ln" d="M113.4 205.3L103.2 193.1"/><path class="ln" d="M129.2 193.2L120.0 180.1"/><path class="ln" d="M156.0 199.9L138.0 168.7"/><path class="ln" d="M163.6 173.4L156.9 158.9"/><path class="ln" d="M182.0 165.8L176.5 150.7"/><path class="ln" d="M201.0 159.8L196.8 144.3"/><path class="ln" d="M223.9 175.2L217.6 139.7"/><path class="ln" d="M240.1 152.9L238.7 136.9"/><path class="ln" d="M260.0 152.0L260.0 136.0"/><path class="ln" d="M279.9 152.9L281.3 136.9"/><path class="ln" d="M296.1 175.2L302.4 139.7"/><path class="ln" d="M319.0 159.8L323.2 144.3"/><path class="ln" d="M338.0 165.8L343.5 150.7"/><path class="ln" d="M356.4 173.4L363.1 158.9"/><path class="ln" d="M364.0 199.9L382.0 168.7"/><path class="ln" d="M390.8 193.2L400.0 180.1"/><path class="ln" d="M406.6 205.3L416.8 193.1"/><path class="ln" d="M421.2 218.8L432.5 207.5"/><path class="ln" d="M419.3 246.3L446.9 223.2"/><path class="ln" d="M446.8 249.2L459.9 240.0"/><path class="ln" d="M457.5 266.0L471.3 258.0"/><path class="ln" d="M466.6 283.6L481.1 276.9"/><path class="ln" d="M455.5 308.9L489.3 296.5"/><path class="ln" d="M480.2 321.0L495.7 316.8"/><path class="ln" d="M484.5 340.4L500.3 337.6"/><path class="ln" d="M487.1 360.1L503.1 358.7"/><path class="ln" d="M468.0 380.0L504.0 380.0"/><path class="solid" d="M130 380v-21.71h15.71v-21.71h15.71v-21.71h15.71v-21.71h15.71v-21.71h15.71v-21.71h15.71v-21.71h15.71v-21.71h15.71v-21.71h15.71v-21.71h15.71v-21.71h15.71v-21.71h15.71v-21.71h15.71v-21.71h15.71V380Z"/><path class="cut" d="M218 380V346a13 13 0 0 1 26 0V380z"/><path class="cut" d="M258 380V322a13 13 0 0 1 26 0V380z"/><path class="cut" d="M298 380V298a13 13 0 0 1 26 0V380z"/><path class="ln" d="M-10 380H530"/><path class="shade-edge" d="M260 380L217.6 139.7"/><path class="shade" d="M260 380L217.6 139.7"/><text class="hr" x="-6.0" y="372.0">4</text><text class="hr" x="10.0" y="289.0">6</text><text class="hr" x="56.2" y="209.0">8</text><text class="hr" x="127.0" y="149.6">10</text><text class="hr" x="213.8" y="118.0">12</text><text class="hr" x="306.2" y="118.0">14</text><text class="hr" x="393.0" y="149.6">16</text><text class="hr" x="463.8" y="209.0">18</text><text class="hr" x="510.0" y="289.0">20</text><text class="hr" x="526.0" y="372.0">22</text><path class="ray" d="M260 42L350 76"/><g class="orb" tabindex="0" role="slider" aria-label="Time of day in Dresden. Arrow keys move the sun." aria-valuemin="0" aria-valuemax="1439" aria-valuenow="720" transform="translate(260 42)"><circle class="hit" r="46"/><circle class="sun" r="30"/><circle class="moon" cx="14" cy="-10" r="26"/></g></svg><p class="pf-clock"></p></div></div><div class="pf-scale" aria-hidden="true"></div></div><main><div class="pf-wrap"><section class="pf-now" aria-label="Right now"><div><h3>Studying</h3><p>MSc Computer Science, TU Dresden</p></div><div><h3>Experience</h3><p>2 years, backend and full-stack</p></div><div><h3>Looking for</h3><p>Werkstudent role: 20 h/week in lectures, full-time in breaks</p></div><div><h3>Languages</h3><p>English C1, German A1</p></div></section></div><div class="pf-wrap"><section class="pf-section" id="work"><h2>Work</h2><article class="pf-feature"><div class="pf-kind">Featured project</div><h3>Ask Your ERP</h3><p class="pf-lead">Plain-English analytics over a 522-table Odoo ERP.</p><p class="pf-quip">522 tables. I counted so you don't have to.</p><ol class="pf-flow"><li>Question<small>Plain English</small></li><li>Retrieve<small>Hybrid search, LLM reranking</small></li><li>Connect<small>Join graph, business glossary</small></li><li>Validate<small>Allow-list check on the SQL</small></li><li>Answer<small>Read-only role, SQL and tables shown</small></li></ol><ul class="pf-points"><li>Built a full-stack text-to-SQL app that answers plain-English questions, showing the SQL and source tables.</li><li>Designed a retrieval pipeline (hybrid search, LLM reranking, join graph, business glossary) that cut prompt size by 91% against sending the full schema.</li><li>Reached 85% accuracy on held-out questions against 78% for the full-schema baseline, at under $0.001 per question.</li><li>Secured LLM-generated SQL with an allow-list validator, a read-only database role and automatic retries.</li></ul><h4>What building it taught me</h4><ul class="pf-points"><li>Describing each table mattered: these schema cards scored 26 points above bare table names.</li><li>An LLM reranker took about 1 s per question; a cross-encoder took about 65 s on CPU.</li><li>A guard rejects any SQL that touches a table the model was not shown.</li><li>The held-out set is small (27 answerable questions, Odoo demo data), so read 85% with that in mind.</li></ul><ul class="pf-tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL/pgvector</li><li>Angular</li><li>Docker</li><li>bge-m3</li><li>LLM APIs</li></ul><div class="pf-links"><a class="pf-btn pf-btn-primary" href="https://srikharshashi.tech/askyourerp" target="_blank" rel="noopener">Try it live</a><a class="" href="https://shashi007-hub.github.io/ask-your-erp/index.html" target="_blank" rel="noopener">Read the story</a><a class="" href="https://shashi007-hub.github.io/ask-your-erp/benchmarks.html" target="_blank" rel="noopener">Benchmarks</a><a href="https://github.com/shashi007-hub/ask-your-erp" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" class="pf-gh" aria-hidden="true" viewBox="0 0 16 16"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg><span>Code on GitHub</span></a></div></article><article class="pf-project"><div><div class="pf-num">02</div><div class="pf-meta">NCR Atleos</div><p class="pf-quip">Your new debit card, fresh from an ATM.</p></div><div><div class="pf-kind">Full-stack platform · durable workflows</div><h3>ATM Card Collection Platform</h3><p>Bank customers collect a personalised debit card at an ATM using a QR code and a phone TOTP code. I developed the Angular frontend, the Spring Boot backend and the durable Temporal workflows behind it.</p><ul class="pf-tags"><li>Angular</li><li>Java</li><li>Spring Boot</li><li>Temporal</li><li>PostgreSQL</li><li>Redis</li><li>AWS</li></ul><details><summary>Full details</summary><ul class="pf-points"><li><b>Frontend:</b> developed the platform's user interface in Angular.</li><li><b>Modular backend:</b> Spring Boot backend for card collection by QR and TOTP code.</li><li><b>Durable workflow:</b> card printing on Temporal, handling faults, retries and unknown outcomes safely.</li><li><b>Secure integrations:</b> Entrust and bank systems through HMAC-signed, idempotent webhooks.</li><li><b>Platform security:</b> mTLS, OAuth 2.0 and strict tenant isolation.</li><li><b>Auditing and reconciliation:</b> hash-chained audit log and a nightly Spring Batch reconciliation job.</li><li><b>Testing and deployment:</b> Testcontainers; deployed to AWS with Terraform and GitHub Actions.</li></ul></details></div></article><article class="pf-project"><div><div class="pf-num">03</div><div class="pf-meta">NCR Atleos</div><p class="pf-quip">Retired some Visual Basic. No flowers, please.</p></div><div><div class="pf-kind">Test tooling · CI/CD pipelines</div><h3>Test Automation Platform</h3><p>A legacy Visual Basic system for testing ATM applications, rebuilt in Python and Robot Framework, with its CI/CD pipelines migrated from Jenkins to GitHub Actions.</p><ul class="pf-tags"><li>Python</li><li>Robot Framework</li><li>Azure</li><li>GitHub Actions</li><li>CI/CD</li></ul><details><summary>Full details</summary><ul class="pf-points"><li><b>Modernisation:</b> rewrite with custom .NET APIs and an XFS simulator on NRobot Server.</li><li><b>Scalable architecture:</b> keyword-driven pluggable interfaces, so new ATM products onboard without framework changes.</li><li><b>CI/CD migration:</b> moved the pipelines from Jenkins to GitHub Actions.</li><li><b>Pipeline automation:</b> Azure VM provisioning, simulator startup and result collection, with email alerts and reports to developers, QA and management.</li><li><b>Parallel execution:</b> test cases split across VMs with aggregated results, cutting QA cycles by up to 8 hours.</li></ul></details></div></article><article class="pf-project"><div><div class="pf-num">04</div><div class="pf-meta">Bachelor thesis</div><p class="pf-quip">A drone that tells on litter.</p></div><div><div class="pf-kind">Computer vision · UAV flight control</div><h3>UAV Trash Detection with YOLOv5 and MAVLink</h3><p>Commanded a physical PixHawk drone through missions using DroneKit over MAVLink, ran YOLOv5 inference on its aerial imagery and raised ServiceNow incidents on threshold-based detections.</p><ul class="pf-tags"><li>Python</li><li>Flutter</li><li>AWS</li><li>YOLOv5</li><li>DroneKit</li></ul><p class="pf-repo"><a href="https://github.com/shashi007-hub/trash-detection-docs" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" class="pf-gh" aria-hidden="true" viewBox="0 0 16 16"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg><span>Curious how the drone pieces fit together? The write-up is on GitHub.</span></a></p><details><summary>Full details</summary><ul class="pf-points"><li><b>Flight control:</b> a Flutter app sends the chosen mission over WebSockets to a Python ground station, which flies the PixHawk drone with DroneKit over MAVLink.</li><li>Used on-drone YOLOv5 inference for real-time trash detection.</li><li>Automated incident reporting via ServiceNow for threshold-based detections.</li><li>Integrated AWS S3 and MongoDB for image storage and management.</li><li>Built a mobile app to monitor drone flights and detection results.</li></ul></details></div></article><article class="pf-project"><div><div class="pf-num">05</div><div class="pf-meta">Device and app</div><p class="pf-quip">The cows had things to say.</p></div><div><div class="pf-kind">Bioacoustics</div><h3>Cattle Plus</h3><p>A cost-effective way to detect respiratory disease in cattle from their sounds.</p><ul class="pf-tags"><li>Flutter</li><li>Firebase</li><li>Python</li><li>TensorFlow</li></ul><p class="pf-repo"><a href="https://github.com/shashi007-hub/cattle-monitoring-bioacoustics" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" class="pf-gh" aria-hidden="true" viewBox="0 0 16 16"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg><span>Want to hear what the cows said? The code is on GitHub.</span></a></p><details><summary>Full details</summary><ul class="pf-points"><li>Raspberry Pi with a MEMS microphone records vocalisations at intervals.</li><li>Audio becomes log mel-spectrograms, classified for distress by a VGG model (96–97% accuracy).</li><li>Noise filtering, on-device inference or optional backend, and 4G/LTE for real-time alerts and sync.</li><li>Farmers get SMS alerts and see data in a Flutter app on Firebase (Firestore, Storage, FCM).</li></ul></details></div></article><article class="pf-project"><div><div class="pf-num">06</div><div class="pf-meta">NCR Atleos</div><p class="pf-quip">No stale ads. The ATM has standards.</p></div><div><div class="pf-kind">Sync agent</div><h3>CX Marketing Campaign Sync Agent</h3><p>Keeps interactive ad campaigns on ATM screens up to date.</p><ul class="pf-tags"><li>C#/.NET</li><li>Angular</li><li>TypeScript</li></ul><details><summary>Full details</summary><ul class="pf-points"><li><b>Campaign sync:</b> .NET agent that downloads campaigns (images, video, Angular bundles) from the server to the ATM.</li><li><b>Lifecycle management:</b> cached locally, released only when marked active and removed on expiry.</li><li><b>Integration:</b> served campaigns to the CXMarketing API, which loads them into iframes on the welcome, attract, loading and thank-you screens.</li></ul></details></div></article></section><section class="pf-section" id="experience"><h2>Experience</h2><div class="pf-role"><h3>Software Engineer 1, NCR Atleos</h3><span class="pf-meta">09/2024 – 09/2026 · Hyderabad</span></div><div class="pf-areas"><div><h4>Card Issuance Platform</h4><p>Built a multi-tenant ATM card collection platform in Java and Spring Boot.</p></div><div><h4>Test Automation Platform</h4><p>Rebuilt a legacy ATM client test system in Python and Robot Framework.</p></div><div><h4>Intelligent Systems</h4><p>Built a real-time Bill Mix Selection Engine and an internal RAG chatbot to improve transaction success.</p></div><div><h4>Performance and Reliability</h4><p>Fixed memory leaks and bottlenecks through profiling, improving stability and responsiveness.</p></div><div><h4>ATM UI and Marketing</h4><p>Built Angular service-availability components and a .NET agent that syncs campaigns to ATM screens.</p></div><div><h4>Accessibility</h4><p>Led ADA and CSA compliance across regions.</p></div></div></section><section class="pf-section" id="education"><h2>Education</h2><div class="pf-path"><div class="pf-meta">10/2026<br>to now</div><div><h3>MSc Computer Science</h3><p>Technische Universität Dresden</p></div></div><div class="pf-path"><div class="pf-meta">09/2020<br>09/2024</div><div><h3>BE Computer Science</h3><p>Osmania University, Hyderabad. Grade 2.1 (German equivalent).</p></div></div></section></div><section class="pf-skills" id="skills"><div class="pf-wrap"><h2>Skills</h2><dl><div><dt>Programming</dt><dd>Java, Python, TypeScript</dd></div><div><dt>Frameworks and orchestration</dt><dd>Spring Boot, Angular, Temporal</dd></div><div><dt>Databases and caching</dt><dd>MySQL, Redis</dd></div><div><dt>Cloud, tools and AI</dt><dd>AWS, Git, GitHub Actions, Claude Code, GitHub Copilot</dd></div><div><dt>Spoken languages</dt><dd>English C1, German A1</dd></div></dl></div></section><div class="pf-wrap"><section class="pf-section" id="awards"><h2>Awards</h2><p class="pf-lead" style="margin-bottom:var(--space-3)">Two firsts. The fifth was out of 200 teams, so I'll take it.</p><div class="pf-awards"><article class="pf-award"><b>1st</b><div class="pf-meta">of 270 teams · 08/2023</div><h3>Hack4Change, Google and T-Hub</h3><p>Built a device to bring bioacoustics research closer to users. Featured in Deccan Chronicle, Hyderabad.</p></article><article class="pf-award"><b>1st</b><div class="pf-meta">of 50 teams · 10/2023</div><h3>HackZ, Osmania Business Technology Incubator</h3><p>Built a medical RAG chatbot to diagnose diseases from symptoms.</p></article><article class="pf-award"><b>5th</b><div class="pf-meta">of 200 teams · 07/2024</div><h3>NCR Atleos Global Hackathon 2024</h3><p>Built a Virtual Teller Application for ATMs, in the internal hackathon across all locations.</p></article></div></section></div></main><footer class="pf-slab" id="contact"><div class="pf-scale" aria-hidden="true"></div><div class="pf-wrap"><h2>Hiring a Werkstudent?</h2><p class="pf-lead" style="margin-bottom:var(--space-3)">I can work up to 20 h/week during lectures and full-time in semester breaks. Write or call me.</p><div class="pf-contacts"><a class="" href="https://srikharshashi.tech/resume" target="_blank" rel="noopener">Resume (PDF)</a><a href="mailto:dasojusrikhar@gmail.com">dasojusrikhar@gmail.com</a><a href="https://github.com/shashi007-hub">github.com/shashi007-hub</a><a href="tel:+4915511064909">+49 15511 064909</a></div></div></footer></div><script>
+(function(){
+var svg=document.querySelector('.pf-hero .pf-yantra'),out=document.querySelector('.pf-clock'),top=document.querySelector('.pf-top');
+if(!svg||!out||!top)return;
+var page=top.closest('.pf');
+var orb=svg.querySelector('.orb'),ray=svg.querySelector('.ray'),shades=svg.querySelectorAll('.shade,.shade-edge');
+var R=Math.PI/180,LAT=51.05,LON=13.74;
+/* [fill behind light text, accent text on a light page, accent text on a dark page] */
+var DAWN=['#7a3512','#7a3512','#ffb27a'],DUSK=['#642036','#642036','#f2a0a8'],NIGHT=['#1f1430','#3a2a6e','#bcaeff'];
+var held=null;   /* minutes after midnight while the visitor holds the sun */
+function mix(a,b,k){var c='#';for(var i=1;i<7;i+=2){c+=('0'+Math.round(parseInt(a.substr(i,2),16)*(1-k)+parseInt(b.substr(i,2),16)*k).toString(16)).slice(-2);}return c;}
+function clamp(x,a,b){return Math.max(a,Math.min(b,x));}
+function today(){
+  var now=new Date(),p={};
+  new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(now).forEach(function(x){p[x.type]=+x.value;});
+  var local=p.hour*60+p.minute;
+  var offset=Math.round((Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)-now.getTime())/60000);
+  var n=(Date.UTC(p.year,p.month-1,p.day)-Date.UTC(p.year,0,0))/864e5;
+  var B=360/365*(n-81)*R;
+  var eot=9.87*Math.sin(2*B)-7.53*Math.cos(B)-1.5*Math.sin(B);
+  var decl=23.44*R*Math.sin(B);
+  var noon=720-LON*4-eot+offset;   /* local clock time of solar noon */
+  var half=Math.acos((Math.sin(-0.83*R)-Math.sin(LAT*R)*Math.sin(decl))/(Math.cos(LAT*R)*Math.cos(decl)))/R*4;
+  return {local:local,decl:decl,noon:noon,rise:noon-half,set:noon+half};
+}
+function draw(){
+  var d=today(),m=held===null?d.local:held;
+  var H=(m-d.noon)/4*R;
+  var el=Math.asin(Math.sin(LAT*R)*Math.sin(d.decl)+Math.cos(LAT*R)*Math.cos(d.decl)*Math.cos(H))/R;
+  var night=m<d.rise||m>d.set;
+  var low=m<d.noon?DAWN:DUSK;
+  /* read the theme's own day colours, then tint the whole page to match the sky */
+  page.style.removeProperty('--band');page.style.removeProperty('--lal');
+  var cs=getComputedStyle(page),g=cs.getPropertyValue('--ground').trim();
+  var dark=parseInt(g.substr(1,2),16)<128;
+  var dayBand=cs.getPropertyValue('--band').trim(),dayText=cs.getPropertyValue('--lal').trim();
+  function tone(day,i){return el<-8?NIGHT[i]:el<0?mix(NIGHT[i],low[i],(el+8)/8):el<9?mix(low[i],day,el/9):day;}
+  page.style.setProperty('--band',tone(dayBand,0));
+  page.style.setProperty('--lal',tone(dayText,dark?2:1));
+  svg.classList.toggle('night',night);
+  var x=436,y=52;
+  if(!night){
+    var f=(m-d.rise)/(d.set-d.rise);
+    x=260-220*Math.cos(Math.PI*f);y=170-128*Math.sin(Math.PI*f);
+    ray.setAttribute('d','M'+x+' '+y+'L350 76');
+    var a=(180-(clamp(m/60,4,22)-4)/18*180)*R;
+    var path='M260 380L'+(260+244*Math.cos(a))+' '+(380-244*Math.sin(a));
+    shades.forEach(function(s){s.setAttribute('d',path);});
+  }
+  orb.setAttribute('transform','translate('+x+' '+y+')');
+  var text=('0'+Math.floor(m/60)).slice(-2)+':'+('0'+Math.floor(m%60)).slice(-2);
+  orb.setAttribute('aria-valuenow',Math.floor(m));
+  orb.setAttribute('aria-valuetext',text);
+  out.textContent=text+' in Dresden · '+(held===null?'drag the '+(night?'moon':'sun'):'let go to return');
+}
+function fromPointer(e){
+  var q=svg.createSVGPoint();q.x=e.clientX;q.y=e.clientY;
+  q=q.matrixTransform(svg.getScreenCTM().inverse());
+  var d=today();
+  if(q.y>270){held=q.x<260?Math.max(0,d.rise-150):Math.min(1439,d.set+150);}
+  else{var f=Math.acos(clamp((260-q.x)/220,-1,1))/Math.PI;held=d.rise+f*(d.set-d.rise);}
+  draw();
+}
+function release(){held=null;svg.classList.remove('dragging');draw();}
+orb.addEventListener('pointerdown',function(e){e.preventDefault();orb.setPointerCapture(e.pointerId);svg.classList.add('dragging');fromPointer(e);});
+orb.addEventListener('pointermove',function(e){if(svg.classList.contains('dragging'))fromPointer(e);});
+orb.addEventListener('pointerup',release);
+orb.addEventListener('pointercancel',release);
+orb.addEventListener('keydown',function(e){
+  var step={ArrowLeft:-15,ArrowDown:-15,ArrowRight:15,ArrowUp:15}[e.key];
+  if(e.key==='Escape'){release();return;}
+  if(!step)return;
+  e.preventDefault();
+  held=((held===null?today().local:held)+step+1440)%1440;draw();
+});
+orb.addEventListener('blur',release);
+draw();setInterval(draw,30000);
+})();
+</script>
+
+</body>
 </html>
